@@ -1,0 +1,2 @@
+dispatcher  km= 128  cost=  962  loads=[8, 10, 10]  fill=93%  km/pallet=4.57
+optimal     km= 100  cost=  850  loads=[10, 10, 8]  fill=93%  km/pallet=3.57

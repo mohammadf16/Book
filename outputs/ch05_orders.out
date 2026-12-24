@@ -1,0 +1,4 @@
+n=10: greedy 345  optimal 378  nodes 39  subsets 1024
+n=20: greedy 763  optimal 765  nodes 51  subsets 1048576
+n=30: greedy 1242  optimal 1250  nodes 79  subsets 1073741824
+n=40: greedy 1679  optimal 1686  nodes 90  subsets 1099511627776

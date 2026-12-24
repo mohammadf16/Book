@@ -1,0 +1,5 @@
+nearest neighbour  +17.7%   after 2-opt + 2.8%
+nearest insertion  +22.5%   after 2-opt +10.2%
+farthest insertion + 7.2%   after 2-opt + 5.2%
+Christofides       +10.1%   after 2-opt + 2.6%
+1-tree bound       - 0.5%

@@ -1,0 +1,7 @@
+nearest neighbour      1333.1    9.7    0.00 s
+sweep, one start       1289.4    9.6    0.00 s
+sweep, all starts      1230.7    9.4    0.02 s
+petals                 1300.3   10.2    0.04 s
+tour then split        1210.6   10.0    0.04 s
+savings                1191.5    9.6    0.00 s
+savings, 21 shapes     1173.4    9.7    0.05 s

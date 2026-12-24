@@ -1,0 +1,7 @@
+round 1 value 14.0 [{0, 1, 2}, {3, 4, 5}]
+round 2 value 20.0 [{0, 1, 2, 3, 4, 5}]
+round 1 value 68.0 [{0, 2, 4}, {1, 3, 6}, {8, 5, 7}]
+round 2 value 72.0 [{0, 1, 2, 3, 4, 5, 6, 7, 8}]
+20 cities  value 516.0  rounds 4  0.2 s
+40 cities  value 656.0  rounds 6  1.2 s
+60 cities  value 766.0  rounds 7  1.6 s

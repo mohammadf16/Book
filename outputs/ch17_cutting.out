@@ -1,0 +1,4 @@
+bars 16.25  prices [1.   0.5  0.25]  best (1, 1, 0) worth 1.50  bound 10.83
+bars 13.25  prices [0.5  0.5  0.25]  best (0, 2, 0) worth 1.00  bound 13.25
+generated 4 patterns, whole bars: 14
+all 12 patterns, whole bars: 14

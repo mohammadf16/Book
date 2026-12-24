@@ -1,0 +1,7 @@
+route 6,1  start [34, 150] latest [90, 270]
+customer 3: (8, 1)
+customer 5: None
+[5, 3, 1, 8] 54 km [38, 90, 150, 183]
+[4, 2] 20 km [60, 89]
+[7, 6] 46 km [30, 87]
+total 120

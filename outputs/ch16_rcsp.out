@@ -1,0 +1,12 @@
+limit 10
+  price 11/14 path (14, 12) bound 15.571
+  price 1 path (14, 12) bound 16.0
+  best bound 16.0 feasible path (20, 6)
+limit 12
+  price 11/14 path (14, 12) bound 14.0
+  price 5/8 path (9, 20) bound 14.0
+  best bound 14.0 feasible path (14, 12)
+limit 15
+  price 11/14 path (14, 12) bound 11.643
+  price 5/8 path (9, 20) bound 12.125
+  best bound 12.125 feasible path (14, 12)

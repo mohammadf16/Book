@@ -1,0 +1,13 @@
+regret 0
+   1 into route 2, +0: [1, 3]
+   4 into route 3, +6: [4, 7]
+   8 into route 2, +8: [8, 1, 3]
+   5 into route 2, +16: [8, 1, 3, 5]
+  left over [6]  length 86
+regret 2
+   6 into route 2, +12: [6, 3]
+   1 into route 2, +0: [1, 6, 3]
+   5 into route 3, +22: [5, 7]
+   8 into route 3, +0: [8, 5, 7]
+   4 into route 1, +10: [4, 2]
+  left over []  length 100

@@ -1,0 +1,20 @@
+capacitated: cost 850.0, km 100
+     truck (2, 4) 20 km 
+     truck (1, 3, 6) 42 km 
+     truck (7, 5, 8) 38 km 
+with pickups: cost 914.0, km 116
+     truck (4, 8) 26 km 
+     truck (2, 5, 7) 48 km 
+     truck (6, 3, 1) 42 km 
+open routes: cost 690.0, km 60
+     truck (2, 4) 12 km 
+     truck (1, 3, 6) 25 km 
+     truck (7, 8, 5) 23 km 
+two depots: cost 770.0, km 80
+     truck (2, 4) 20 km 
+     truck (3, 1, 6) 22 km from (9, 5)
+     truck (7, 5, 8) 38 km 
+mixed fleet: cost 790.0, km 112
+     small (6,) 34 km 
+     small (1, 3, 5) 46 km 
+     large (2, 4, 7, 8) 32 km 

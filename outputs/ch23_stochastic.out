@@ -1,0 +1,17 @@
+average demand: [(2, 4), (1, 3, 6), (7, 5, 8)]
+   planned 100  expected 118.59  with early refill 115.56
+same groups, best order: [(4, 2), (3, 6, 1), (8, 5, 7)]
+   planned 100  expected 111.33  with early refill 111.11
+expected cost: [(4, 2), (3, 6, 1), (8, 5, 7)]
+   planned 100  expected 111.33  with early refill 111.11
+early refill allowed: [(4, 2), (3, 6, 1), (8, 5, 7)]
+   planned 100  expected 111.33  with early refill 111.11
+simulated: 118.54 111.3
+risk <= 0.4: 3 vans, 100 km, expected 118.59
+   [(2, 4), (1, 3, 6), (7, 5, 8)]
+risk <= 0.2: 4 vans, 112 km, expected 112.67
+   [(2,), (1, 6), (4, 7), (3, 5, 8)]
+risk <= 0.1: 4 vans, 112 km, expected 112.67
+   [(2,), (1, 6), (4, 7), (3, 5, 8)]
+risk <= 0.0: 5 vans, 124 km, expected 124.00
+   [(2,), (4,), (8,), (1, 6), (3, 5, 7)]

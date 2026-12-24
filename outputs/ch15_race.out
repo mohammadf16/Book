@@ -1,0 +1,11 @@
+seconds            0.5        1        2        5
+alns            1143.2   1141.0   1140.0   1136.1
+alns + pool     1143.8   1143.3   1138.0   1139.0
+ablation, 2 seconds, 3 seeds per instance
+  full                   1139.6   worse than full: 0
+  equal weights          1139.6   worse than full: 3
+  no regret              1157.0   worse than full: 10
+  random removal only    1141.6   worse than full: 5
+  string removal only    1139.6   worse than full: 4
+  no string removal      1140.2   worse than full: 6
+  accept better only     1147.2   worse than full: 6

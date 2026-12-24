@@ -1,0 +1,5 @@
+PyVRP   1 s: 27962  vans 26  gap 1.34%
+PyVRP   5 s: 27659  vans 26  gap 0.25%
+PyVRP  20 s: 27591  vans 26  gap 0.00%
+Sepidar plain: 100 km, vans 3 feasible True
+Sepidar with windows: 106 km, vans 3 feasible True

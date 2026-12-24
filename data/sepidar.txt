@@ -1,0 +1,18 @@
+SEPIDAR
+
+VEHICLE
+NUMBER     CAPACITY
+  8          10
+
+CUSTOMER
+CUST NO.  XCOORD.  YCOORD.  DEMAND  READY TIME  DUE DATE  SERVICE TIME
+
+    0        0        0        0        0          540          0
+    1        6        4        2      150          270         15
+    2       -4        1        5       30           90         15
+    3       11        4        2       90          210         15
+    4       -3       -5        5       60          150         15
+    5       11       -8        2        0           60         15
+    6        7       10        6        0           90         15
+    7        2       -6        2       30           90         15
+    8        5       -4        4      120          210         15

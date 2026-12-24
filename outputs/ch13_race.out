@@ -1,0 +1,16 @@
+nearest neighbour, start       1333.1     0  0.00 s
+nearest neighbour, best, 1     1221.0    11  0.01 s
+nearest neighbour, best, 2     1214.0    12  0.01 s
+nearest neighbour, best, 4     1185.3    14  0.02 s
+nearest neighbour, first, 4    1195.6    28  0.01 s
+sweep, one start, start        1289.4     0  0.00 s
+sweep, one start, best, 1      1245.7     6  0.00 s
+sweep, one start, best, 2      1222.5     8  0.01 s
+sweep, one start, best, 4      1200.4    11  0.02 s
+sweep, one start, first, 4     1200.7    21  0.01 s
+savings, start                 1191.5     0  0.00 s
+savings, best, 1               1187.1     2  0.00 s
+savings, best, 2               1182.3     3  0.00 s
+savings, best, 4               1175.6     4  0.01 s
+savings, first, 4              1175.6     6  0.01 s
+savings, 41 shapes, best, 4    1152.4    14  0.77 s

@@ -1,0 +1,11 @@
+step     1  mean length  3414.2  w = [-2.98  0.31 -0.01]
+step    10  mean length  1745.4  w = [-7.53  2.93  0.86]
+step   100  mean length  1602.3  w = [-12.4   12.85   0.93]
+step  1500  mean length  1499.7  w = [-28.26  30.95   0.39]
+training 66 s
+                       nearest  learned  best of 200  savings
+race (n=60)             1592.0   1475.5       1325.9   1195.1
+same kind, n=200        4395.9   3810.6       3692.9   3189.2
+clusters, n=60          1118.5    929.8        877.7    818.7
+long routes, Q=250       942.9    945.2        827.5    709.8
+best known on the race: 1134.2

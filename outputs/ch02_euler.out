@@ -1,0 +1,3 @@
+street length 42
+odd vertices: ['A', 'D', 'E', 'F']
+['A', 'D', 'B', 'E', 'F', 'A', 'D', 'E', 'F', 'C', 'B', 'A']

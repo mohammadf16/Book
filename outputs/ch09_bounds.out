@@ -1,0 +1,21 @@
+Sepidar  K=3
+   assignment        84.00
+   load              84.80
+   flow              97.08
+   capacity cuts    100.00
+   partition        100.00   67 sets
+   optimal          100.00
+random 4  K=3
+   assignment       210.00
+   load             227.24
+   flow             239.03
+   capacity cuts    284.67
+   partition        288.00   382 sets
+   optimal          288.00
+random 8  K=4
+   assignment       228.00
+   load             243.20
+   flow             257.78
+   capacity cuts    284.00
+   partition        281.00   270 sets
+   optimal          284.00

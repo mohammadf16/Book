@@ -1,0 +1,6 @@
+X-n101-k25 customers 100 capacity 206 load / capacity 24.99
+solution file: valid True vans 26 stated 27591 computed 27591
+same routes without rounding: 27598.4
+savings           28986  vans 28  gap 5.06%
+iterated search   27981  vans 27  gap 1.41%
+ALNS              27729  vans 26  gap 0.50%

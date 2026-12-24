@@ -1,0 +1,6 @@
+after 6 Seg(first=0, last=6, load=6, time=49, early=0, late=56, warp=0)
+after 3 Seg(first=0, last=3, load=8, time=84, early=21, late=56, warp=0)
+after 1 Seg(first=0, last=1, load=10, time=109, early=56, late=56, warp=0)
+after 0 Seg(first=0, last=0, load=10, time=129, early=56, late=56, warp=0)
+without 3: Seg(first=0, last=0, load=8, time=129, early=56, late=56, warp=0)
+6 then 5: Seg(first=0, last=0, load=8, time=146, early=0, late=0, warp=33)

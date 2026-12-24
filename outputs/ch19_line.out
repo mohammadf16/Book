@@ -1,0 +1,9 @@
+weight of the centre 0
+  master  80.00 at 10.00 | ask 10.00 -> C  58.00
+  master  62.40 at 14.40 | ask 14.40 -> D  57.60
+  master  60.00 at 12.00 | ask 12.00 -> C  60.00
+weight of the centre 0.5
+  master  80.00 at 10.00 | ask 10.00 -> C  58.00
+  master  62.40 at 14.40 | ask 12.20 -> D  59.80
+  master  60.00 at 12.00 | ask 12.10 -> D  59.90
+                   again | ask 12.00 -> C  60.00

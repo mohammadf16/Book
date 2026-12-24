@@ -1,0 +1,12 @@
+67 feasible customer sets
+IP 850.0
+   (2, 4) km 20 value 1.0
+   (1, 3, 6) km 42 value 1.0
+   (7, 5, 8) km 38 value 1.0
+LP 837.6
+   (2, 4) km 20 value 1.0
+   (6, 8) km 42 value 0.2
+   (1, 3, 6) km 42 value 0.6
+   (6, 5, 7) km 58 value 0.2
+   (1, 8, 5, 7) km 48 value 0.4
+   (3, 5, 8, 7) km 50 value 0.4

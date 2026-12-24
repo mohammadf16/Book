@@ -1,0 +1,24 @@
+van alone: 72 km
+speed x1, reach 20:  56.1 km of van time
+    0 -> 3  van [2]  drone 6
+    3 -> 8  van [1]  drone 5
+    8 -> 0  van [7]  drone 4
+speed x2, reach 20:  41.2 km of van time
+    0 -> 4  van []  drone 2
+    4 -> 7  van []  drone -
+    7 -> 8  van []  drone 5
+    8 -> 1  van []  drone 3
+    1 -> 0  van []  drone 6
+speed x2, reach 12:  64.0 km of van time
+    0 -> 1  van []  drone -
+    1 -> 6  van []  drone -
+    6 -> 3  van []  drone -
+    3 -> 5  van []  drone -
+    5 -> 7  van []  drone -
+    7 -> 4  van []  drone 8
+    4 -> 0  van []  drone 2
+speed x2, reach 99:  38.0 km of van time
+    0 -> 4  van []  drone 2
+    4 -> 8  van [7]  drone 5
+    8 -> 1  van []  drone 3
+    1 -> 0  van []  drone 6

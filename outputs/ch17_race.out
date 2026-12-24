@@ -1,0 +1,11 @@
+ 1 best  1303.6  bound  1272.2  gap  2.4%  rounds  33  columns  1758   1.4 s  plan  1374.0
+ 2 best  1054.6  bound   999.1  gap  5.3%  rounds  51  columns  2613   0.4 s  plan  1104.1
+ 3 best  1133.8  bound  1087.9  gap  4.0%  rounds  34  columns  1692   0.2 s  plan  1178.7
+ 4 best  1005.3  bound   971.0  gap  3.4%  rounds  35  columns  1738   0.2 s  plan  1054.1
+ 5 best  1141.7  bound  1100.4  gap  3.6%  rounds  32  columns  1658   0.2 s  plan  1248.8
+ 6 best  1217.3  bound  1166.6  gap  4.2%  rounds  29  columns  1336   0.2 s  plan  1277.9
+ 7 best  1118.1  bound  1060.8  gap  5.1%  rounds  28  columns  1435   0.2 s  plan  1158.1
+ 8 best  1031.7  bound  1000.8  gap  3.0%  rounds  42  columns  2124   0.3 s  plan  1128.8
+ 9 best  1206.8  bound  1140.7  gap  5.5%  rounds  36  columns  1829   0.2 s  plan  1288.6
+10 best  1128.9  bound  1102.3  gap  2.4%  rounds  25  columns  1237   0.1 s  plan  1142.4
+mean gap 3.89%  mean plan 1195.5

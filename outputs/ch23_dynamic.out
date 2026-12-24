@@ -1,0 +1,6 @@
+go at once                 117.5 +- 2.7
+wait as long as possible    82.3 +- 3.0
+rollout                     78.6 +- 1.9
+hindsight (bound)           71.0 +- 1.5
+wait - rollout, same days    3.7 +- 2.1
+rollout better on 32% of days, worse on 39%

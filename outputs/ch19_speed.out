@@ -1,0 +1,11 @@
+method           rounds  exact  columns   LP s  total s
+one column          938    938     1057   1.21     7.62
+one per end         106    106    10409   3.32     4.91
+three per end        83     83    24049   6.27     8.84
+smoothing 0.5        71     73     6419   1.40     2.43
+smoothing 0.8        69     72     5153   0.97     1.97
+smoothing 0.9        87     93     5118   1.04     2.36
+short lists 10       88     13     6868   2.19     3.11
+savings start       101    101     9774   2.95     4.38
+room 1200           123    123      887   0.83     2.67
+0.8 and room         71     75     1122   0.39     1.44
