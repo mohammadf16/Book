@@ -1,5 +1,6 @@
 """The printed outputs of the book are the outputs of these programs."""
 import os
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -13,6 +14,7 @@ TIMED = {                      # print seconds, or depend on the time limit
     "ch20_cuts", "ch21_tree", "ch22_check", "ch22_enum", "ch22_growth",
     "ch23_dynamic", "ch23_learning", "ch24_bench", "ch24_ortools",
     "ch24_pyvrp"}
+TIES = {"ch10_vrptw"}           # several plans of equal length: compare values
 BOOK = {p.stem: p for p in ROOT.rglob("ch*.out")}
 NAMES = sorted(set(BOOK) - TIMED)
 
@@ -24,4 +26,7 @@ def test_output(name):
                          capture_output=True, text=True, encoding="utf8",
                          env={**os.environ, "PYTHONIOENCODING": "utf8"})
     assert run.returncode == 0, run.stderr[-500:]
-    assert run.stdout.split() == BOOK[name].read_text(encoding="utf8").split()
+    mine, book = run.stdout, BOOK[name].read_text(encoding="utf8")
+    if name in TIES:
+        mine, book = (re.sub(r"\[\[.*\]\]", "", text) for text in (mine, book))
+    assert mine.split() == book.split()
