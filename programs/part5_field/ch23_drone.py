@@ -21,6 +21,7 @@ def van(u, s, w):
     return min(van(u, s ^ (1 << i), i) + dist(i, w)
                for i in N if s >> i & 1)
 
+# [solve]
 def solve(speed, reach):
     """speed: drone speed / van speed; reach: longest flight (km)"""
     def fly(i, j):
@@ -54,6 +55,7 @@ def solve(speed, reach):
     return t, [(u, w, [i for i in N if s >> i & 1], step(u, s, w)[1])
                for u, s, w in plan]
 
+# [main]
 if __name__ == "__main__":
     print("van alone:", van(0, sum(1 << i for i in N), 0), "km")
     for speed, reach in ((1, 20), (2, 20), (2, 12), (2, 99)):

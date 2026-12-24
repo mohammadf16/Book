@@ -85,6 +85,7 @@ def guess(wave, arrive):
                 b[i] = np.random.randint(wave + 1, 7)
     return b
 
+# [rollout]
 @njit
 def rollout(arrive, km, samples):
     wave, done, cost = 0, 0, 0
@@ -112,6 +113,7 @@ def rollout(arrive, km, samples):
             cost += LATE
     return cost
 
+# [hindsight]
 @njit
 def hindsight(arrive, km):
     """best cost if the whole day were known in the morning"""
