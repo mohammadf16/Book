@@ -4,11 +4,14 @@ from sepidar import DEMAND, CAPACITY, FIXED, PER_KM, route_length
 
 def feasible_routes():
     """best stop order for every customer set that fits in a vehicle"""
-    routes = {}
-    for k in range(1, 6):
-        for s in combinations(range(1, 9), k):
-            if sum(DEMAND[c] for c in s) <= CAPACITY:
-                routes[s] = min(permutations(s), key=route_length)
+    routes, customers = {}, range(1, len(DEMAND))
+    for k in customers:
+        fits = [s for s in combinations(customers, k)
+                if sum(DEMAND[c] for c in s) <= CAPACITY]
+        if not fits:
+            break                      # larger sets cannot fit either
+        for s in fits:
+            routes[s] = min(permutations(s), key=route_length)
     return routes
 # [/routes]
 

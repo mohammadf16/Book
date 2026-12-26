@@ -165,3 +165,17 @@ def test_wrong_certificate_is_rejected():
 @pytest.mark.parametrize("seed", [1, 2, 3, 4, 6, 7, 9, 10])
 def test_other_certificates(seed):
     test_certificate(seed)
+
+# [four]
+def test_four_shops_three_ways():
+    """column generation, a cut, a triple and a branch on the small map"""
+    from ch17_four import generate
+    start = [(1,), (2,), (3,), (4,)]
+    everything = lambda s: True
+    value = lambda cuts, ok=everything: generate(
+        [s for s in start if ok(s)], cuts, ok)[0]
+    assert value([]) == pytest.approx(30)
+    assert value([(lambda s: 1, 2)]) == pytest.approx(32)
+    odd = (lambda s: -(len({1, 2, 4} & set(s)) // 2), -1)
+    assert value([odd]) == pytest.approx(32)
+    assert value([], lambda s: not {1, 2} <= set(s)) == pytest.approx(32)

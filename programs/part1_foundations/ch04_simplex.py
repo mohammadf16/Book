@@ -8,7 +8,7 @@ def simplex(c, A, b, show=False):
          + [Fraction(int(i == j)) for j in range(m)]
          + [Fraction(b[i])] for i in range(m)]
     z = [Fraction(-v) for v in c] + [Fraction(0)] * (m + 1)
-    basis = [n + i for i in range(m)]
+    basis, stalled = [n + i for i in range(m)], False
     while True:
         if show:
             for row, name in zip(T + [z], basis + ["z"]):
@@ -17,10 +17,13 @@ def simplex(c, A, b, show=False):
         enter = min(range(n + m), key=lambda j: z[j])
         if z[enter] >= 0:
             break                              # optimal
+        if stalled:                            # Bland: no cycling
+            enter = next(j for j in range(n + m) if z[j] < 0)
         rows = [i for i in range(m) if T[i][enter] > 0]
         if not rows:
             raise ValueError("unbounded")
         leave = min(rows, key=lambda i: (T[i][-1] / T[i][enter], basis[i]))
+        stalled = T[leave][-1] == 0            # degenerate step ahead
         p = T[leave][enter]
         T[leave] = [v / p for v in T[leave]]
         for row in T[:leave] + T[leave + 1:] + [z]:

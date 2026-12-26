@@ -13,6 +13,37 @@
 
 ## بخش اول: مبانی
 
+| برنامه | کار | خروجی |
+|---|---|---|
+| [`ch00_basics`](part1_foundations/ch00_basics.py) | متغیر، حساب، چاپ و شرط | [خروجی](../outputs/ch00_basics.out) |
+| [`ch00_functions`](part1_foundations/ch00_functions.py) | تابع، مرتب‌سازی، حلقه‌ی شرطی، هرم و رکورد | [خروجی](../outputs/ch00_functions.out) |
+| [`ch00_lists`](part1_foundations/ch00_lists.py) | فهرست، حلقه، چندتایی، مجموعه و واژه‌نامه | [خروجی](../outputs/ch00_lists.out) |
+| [`ch01_evaluate`](part1_foundations/ch01_evaluate.py) | سنجش دو برنامه | [خروجی](../outputs/ch01_evaluate.out) |
+| [`ch01_schedule`](part1_foundations/ch01_schedule.py) | زمان‌بندی یک مسیر با بازه‌ی زمانی | [خروجی](../outputs/ch01_schedule.out) |
+| [`ch01_shift`](part1_foundations/ch01_shift.py) | دیرترین خروج بی‌زیان | [خروجی](../outputs/ch01_shift.out) |
+| [`ch02_bfs`](part1_foundations/ch02_bfs.py) | جست‌وجوی سطح‌به‌سطح | [خروجی](../outputs/ch02_bfs.out) |
+| [`ch02_double`](part1_foundations/ch02_double.py) | تور با دو برابر کردن درخت | [خروجی](../outputs/ch02_double.out) |
+| [`ch02_euler`](part1_foundations/ch02_euler.py) | تور اویلری با روش هیرهولزر و مسئله‌ی برف‌روب | [خروجی](../outputs/ch02_euler.out) |
+| [`ch02_floyd`](part1_foundations/ch02_floyd.py) | بستار متریک | [خروجی](../outputs/ch02_floyd.out) |
+| [`ch02_growth`](part1_foundations/ch02_growth.py) | شمارش کامل و رشد زمان | [خروجی](../outputs/ch02_growth.out) |
+| [`ch02_mst`](part1_foundations/ch02_mst.py) | درخت پوشای کمینه‌ی سپیدار | [خروجی](../outputs/ch02_mst.out) |
+| [`ch03_facility`](part1_foundations/ch03_facility.py) | مقایسه‌ی کران دو مدل | [خروجی](../outputs/ch03_facility.out) |
+| [`ch03_fleet`](part1_foundations/ch03_fleet.py) | انتخاب ناوگان | [خروجی](../outputs/ch03_fleet.out) |
+| [`ch03_routes`](part1_foundations/ch03_routes.py) | ساخت همه‌ی مسیرهای شدنی و انتخاب بهترین‌ها با افراز مجموعه | [خروجی](../outputs/ch03_routes.out) |
+| [`ch03_shifts`](part1_foundations/ch03_shifts.py) | شیفت رانندگان | [خروجی](../outputs/ch03_shifts.out) |
+| [`ch03_soft`](part1_foundations/ch03_soft.py) | دو کار روی یک سکو | [خروجی](../outputs/ch03_soft.out) |
+| [`ch04_assign`](part1_foundations/ch04_assign.py) | تخصیص | [خروجی](../outputs/ch04_assign.out) |
+| [`ch04_prices`](part1_foundations/ch04_prices.py) | قیمت مشتری | [خروجی](../outputs/ch04_prices.out) |
+| [`ch04_sensitivity`](part1_foundations/ch04_sensitivity.py) | تغییر ساعت راننده | [خروجی](../outputs/ch04_sensitivity.out) |
+| [`ch04_simplex`](part1_foundations/ch04_simplex.py) | سیمپلکس با کسر دقیق | [خروجی](../outputs/ch04_simplex.out) |
+| [`ch04_transport`](part1_foundations/ch04_transport.py) | حمل‌ونقل و پتانسیل‌ها | [خروجی](../outputs/ch04_transport.out) |
+| [`ch05_atsp`](part1_foundations/ch05_atsp.py) | شاخه و کران با تخصیص | [خروجی](../outputs/ch05_atsp.out) |
+| [`ch05_cover`](part1_foundations/ch05_cover.py) | صفحه‌ی برشی با برش پوشش | [خروجی](../outputs/ch05_cover.out) |
+| [`ch05_knapsack`](part1_foundations/ch05_knapsack.py) | شاخه و کران کوله‌پشتی | [خروجی](../outputs/ch05_knapsack.out) |
+| [`ch05_log`](part1_foundations/ch05_log.py) | مدل چیدن و تخصیص در HiGHS | [خروجی](../outputs/ch05_log.out) |
+| [`ch05_mip`](part1_foundations/ch05_mip.py) | شاخه و کران عمومی | [خروجی](../outputs/ch05_mip.out) |
+| [`ch05_orders`](part1_foundations/ch05_orders.py) | مقایسه‌ی حریصانه، بهینه و تعداد گره | [خروجی](../outputs/ch05_orders.out) |
+
 ### فصل ۱: لجستیک و مسئله‌ی مسیریابی
 
 | برنامه | کار | خروجی |
@@ -167,6 +198,7 @@
 | برنامه | کار | خروجی |
 |---|---|---|
 | [`ch17_cutting`](part4_exact/ch17_cutting.py) | برش شاخه | [خروجی](../outputs/ch17_cutting.out) |
+| [`ch17_four`](part4_exact/ch17_four.py) | حلقه‌ی کامل برای چهار فروشگاه | [خروجی](../outputs/ch17_four.out) |
 | [`ch17_race`](part4_exact/ch17_race.py) | تولید ستون کامل روی میدان مسابقه | [خروجی](../outputs/ch17_race.out) |
 | [`ch17_sepidar`](part4_exact/ch17_sepidar.py) | تولید ستون سپیدار، ستون به ستون | [خروجی](../outputs/ch17_sepidar.out) |
 
@@ -192,6 +224,7 @@
 | برنامه | کار | خروجی |
 |---|---|---|
 | [`ch20_cuts`](part4_exact/ch20_cuts.py) | برش ظرفیت و سه‌تایی درون تولید ستون | [خروجی](../outputs/ch20_cuts.out) |
+| [`ch20_four`](part4_exact/ch20_four.py) | دو برش و دو شاخه برای چهار فروشگاه | [خروجی](../outputs/ch20_four.out) |
 | [`ch20_hand`](part4_exact/ch20_hand.py) | مثال‌های دستی برش | [خروجی](../outputs/ch20_hand.out) |
 | [`ch20_rankone`](part4_exact/ch20_rankone.py) | برش‌های رتبه‌ی یک با حافظه‌ی کامل و محدود | [خروجی](../outputs/ch20_rankone.out) |
 

@@ -1,0 +1,10 @@
+no cut
+  bound 30  value of the prices 30  lowest reduced cost 0
+at least two vehicles
+  bound 32  value of the prices 32  lowest reduced cost 0
+triple 1 2 4
+  bound 32  value of the prices 32  lowest reduced cost 0
+1 and 2 together
+  bound 34  value of the prices 34  lowest reduced cost 0
+1 and 2 apart
+  bound 32  value of the prices 32  lowest reduced cost 0

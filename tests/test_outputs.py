@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 TIMED = {                      # print seconds, or depend on the time limit
     "ch02_growth", "ch07_subtour",
     "ch05_log", "ch12_race", "ch13_race", "ch14_race", "ch15_race",
-    "ch17_race", "ch18_label", "ch19_arcs", "ch19_bucket", "ch19_speed",
+    "ch17_four", "ch17_race", "ch18_label", "ch19_arcs", "ch19_bucket", "ch19_speed",
     "ch20_cuts", "ch21_tree", "ch22_check", "ch22_enum", "ch22_growth",
     "ch23_dynamic", "ch23_learning", "ch24_bench", "ch24_ortools",
     "ch24_pyvrp"}

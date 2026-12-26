@@ -14,7 +14,8 @@ def schedule(route, start=0):
             return False, waiting, None
         waiting += begin - arrive
         t, here = begin + SERVICE, c
-    return True, waiting, t + dist(here, 0) / SPEED
+    finish = t + dist(here, 0) / SPEED
+    return finish <= DUE[0], waiting, finish   # depot closes at DUE[0]
 
 for route in [(1, 3, 6), (6, 3, 1), (7, 5, 8), (5, 7, 8), (2, 4)]:
     print(route)

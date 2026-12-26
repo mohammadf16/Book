@@ -25,20 +25,23 @@ def insertion(d, far=False, start=0):
 def two_opt(d, tour):
     """best improving exchange of two edges until none is left"""
     tour, n = tour[:], len(tour)
-    while True:
+    while n > 3:
         gain, i, j = max((d[tour[i]][tour[i + 1]]
                           + d[tour[j]][tour[(j + 1) % n]]
                           - d[tour[i]][tour[j]]
                           - d[tour[i + 1]][tour[(j + 1) % n]], i, j)
-                         for i in range(n - 1) for j in range(i + 1, n))
+                         for i in range(n - 2) for j in range(i + 2, n)
+                         if (i, j) != (0, n - 1))   # skip adjacent edges
         if gain <= 1e-9:
             return tour
         tour[i + 1:j + 1] = reversed(tour[i + 1:j + 1])
+    return tour
 # [christofides]
 import networkx as nx
 
 def christofides(d):
     n = len(d)
+    assert all(d[i][j] == d[j][i] for i in range(n) for j in range(i))
     G = nx.Graph()
     G.add_weighted_edges_from((i, j, d[i][j])
                               for i in range(n) for j in range(i))

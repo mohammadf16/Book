@@ -8,6 +8,7 @@ def kruskal(n, dist):
 
     def root(v):                       # representative of v's component
         while parent[v] != v:
+            parent[v] = parent[parent[v]]   # halve the path on the way
             v = parent[v]
         return v
 

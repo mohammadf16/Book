@@ -13,23 +13,27 @@ def two_way(roads):
 import heapq
 
 def dijkstra(adj, source, target=None):
-    dist, prev, done = {source: 0}, {}, []
+    dist, prev, done = {source: 0}, {}, {}     # done: fast lookup, in order
     heap = [(0, source)]
     while heap:
         d, v = heapq.heappop(heap)
         if v in done:
             continue                       # an older, longer label of v
-        done.append(v)
+        done[v] = d
         if v == target:
             break
         for w, length in adj[v].items():
             if d + length < dist.get(w, float("inf")):
                 dist[w], prev[w] = d + length, v
                 heapq.heappush(heap, (dist[w], w))
-    return dist, prev, done
+    return dist, prev, list(done)
 
 def path(prev, v):
-    return path(prev, prev[v]) + [v] if v in prev else [v]
+    route = [v]
+    while v in prev:                       # walk back to the source
+        v = prev[v]
+        route.append(v)
+    return route[::-1]
 
 if __name__ == "__main__":
     dist, prev, done = dijkstra(two_way(ROADS), "S")

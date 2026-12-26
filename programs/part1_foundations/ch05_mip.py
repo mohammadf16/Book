@@ -17,9 +17,10 @@ def solve_mip(c, A, b, eps=1e-6):
     heap = [(-z, 0, [0] * n, [None] * n, x)]
     while heap:
         z, _, lo, hi, x = heapq.heappop(heap)
-        z, nodes = -z, nodes + 1
+        z = -z
         if z <= best + eps:
             break                              # no open node can be better
+        nodes += 1
         frac = [abs(v - round(v)) for v in x]
         shown = [round(float(v), 3) + 0.0 for v in x]
         print(f"node {nodes}: bound {z:.3f}  x = {shown}")

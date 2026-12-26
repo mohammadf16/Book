@@ -13,6 +13,8 @@ def best_departure(route):
         slack = min(slack, DUE[c] - begin + waited)
         t, here = begin + SERVICE, c
     finish = t + dist(here, 0) / SPEED
+    if finish > DUE[0]:
+        return None                            # depot already closed
     shift = min(slack, waited)
     return shift, finish, finish - shift       # leave, return, duration
 

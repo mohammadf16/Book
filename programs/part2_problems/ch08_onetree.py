@@ -15,7 +15,7 @@ def one_tree(d, price):
     return sum(w(*e) for e in edges) - 2 * sum(price), degree
 
 def ascent(d, step=1.0, rounds=60, shrink=0.95, show=0):
-    price, best = [0.0] * len(d), 0
+    price, best = [0.0] * len(d), float("-inf")
     for k in range(rounds):
         bound, degree = one_tree(d, price)
         best = max(best, bound)

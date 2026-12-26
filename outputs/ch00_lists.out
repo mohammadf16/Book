@@ -1,0 +1,16 @@
+6 1
+[3, 1] [1, 3, 6]
+[6, 3, 1, 8] 4
+sum 18 18
+place 0 holds 6
+place 1 holds 3
+place 2 holds 1
+10 {1, 3} False
+6 18
+customer 2 has a big load: 5
+customer 6 has a big load: 6
+customer 4 has a big load: 5
+[0, 1, 4, 9, 16] [2, 6, 4]
+[(0, 6), (6, 3), (3, 0)]
+0 a
+1 b

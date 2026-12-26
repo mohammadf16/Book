@@ -77,7 +77,7 @@ Book/
 
 <div dir="rtl" align="right">
 
-شرح یک‌خطی هر ۹۸ برنامه در [فهرست کامل برنامه‌ها](programs/README.md) است.
+شرح یک‌خطی هر ۱۰۳ برنامه در [فهرست کامل برنامه‌ها](programs/README.md) است.
 
 <a name="chapters"></a>
 ## نقشه‌ی فصل‌ها
@@ -86,6 +86,7 @@ Book/
 
 | فصل | موضوع | برنامه‌ها |
 |---|---|---|
+| ۰ | پیش‌نیاز: پایتون از صفر | [`ch00_basics`](programs/part1_foundations/ch00_basics.py) [`ch00_functions`](programs/part1_foundations/ch00_functions.py) [`ch00_lists`](programs/part1_foundations/ch00_lists.py) |
 | ۱ | لجستیک و مسئله‌ی مسیریابی | [`ch01_evaluate`](programs/part1_foundations/ch01_evaluate.py) [`ch01_schedule`](programs/part1_foundations/ch01_schedule.py) [`ch01_shift`](programs/part1_foundations/ch01_shift.py) |
 | ۲ | گراف و پیچیدگی محاسباتی | [`ch02_bfs`](programs/part1_foundations/ch02_bfs.py) [`ch02_double`](programs/part1_foundations/ch02_double.py) [`ch02_euler`](programs/part1_foundations/ch02_euler.py) [`ch02_floyd`](programs/part1_foundations/ch02_floyd.py) [`ch02_growth`](programs/part1_foundations/ch02_growth.py) [`ch02_mst`](programs/part1_foundations/ch02_mst.py) |
 | ۳ | مدل‌سازی خطی و صحیح | [`ch03_facility`](programs/part1_foundations/ch03_facility.py) [`ch03_fleet`](programs/part1_foundations/ch03_fleet.py) [`ch03_routes`](programs/part1_foundations/ch03_routes.py) [`ch03_shifts`](programs/part1_foundations/ch03_shifts.py) [`ch03_soft`](programs/part1_foundations/ch03_soft.py) |
@@ -117,10 +118,10 @@ Book/
 | فصل | موضوع | برنامه‌ها |
 |---|---|---|
 | ۱۶ | آزادسازی لاگرانژی | [`ch16_facility`](programs/part4_exact/ch16_facility.py) [`ch16_gap`](programs/part4_exact/ch16_gap.py) [`ch16_prices`](programs/part4_exact/ch16_prices.py) [`ch16_qroute`](programs/part4_exact/ch16_qroute.py) [`ch16_rcsp`](programs/part4_exact/ch16_rcsp.py) |
-| ۱۷ | تولید ستون | [`ch17_cutting`](programs/part4_exact/ch17_cutting.py) [`ch17_race`](programs/part4_exact/ch17_race.py) [`ch17_sepidar`](programs/part4_exact/ch17_sepidar.py) |
+| ۱۷ | تولید ستون | [`ch17_cutting`](programs/part4_exact/ch17_cutting.py) [`ch17_four`](programs/part4_exact/ch17_four.py) [`ch17_race`](programs/part4_exact/ch17_race.py) [`ch17_sepidar`](programs/part4_exact/ch17_sepidar.py) |
 | ۱۸ | برچسب‌گذاری: موتور تولید ستون | [`ch18_hand`](programs/part4_exact/ch18_hand.py) [`ch18_label`](programs/part4_exact/ch18_label.py) [`ch18_vrptw`](programs/part4_exact/ch18_vrptw.py) |
 | ۱۹ | شتاب‌دهی: از درست به سریع | [`ch19_arcs`](programs/part4_exact/ch19_arcs.py) [`ch19_bucket`](programs/part4_exact/ch19_bucket.py) [`ch19_line`](programs/part4_exact/ch19_line.py) [`ch19_speed`](programs/part4_exact/ch19_speed.py) |
-| ۲۰ | برش در تولید ستون | [`ch20_cuts`](programs/part4_exact/ch20_cuts.py) [`ch20_hand`](programs/part4_exact/ch20_hand.py) [`ch20_rankone`](programs/part4_exact/ch20_rankone.py) |
+| ۲۰ | برش در تولید ستون | [`ch20_cuts`](programs/part4_exact/ch20_cuts.py) [`ch20_four`](programs/part4_exact/ch20_four.py) [`ch20_hand`](programs/part4_exact/ch20_hand.py) [`ch20_rankone`](programs/part4_exact/ch20_rankone.py) |
 | ۲۱ | شاخه و قیمت | [`ch21_hand`](programs/part4_exact/ch21_hand.py) [`ch21_tree`](programs/part4_exact/ch21_tree.py) |
 | ۲۲ | شمارش مسیرها و گواهی بهینگی | [`ch22_check`](programs/part4_exact/ch22_check.py) [`ch22_enum`](programs/part4_exact/ch22_enum.py) [`ch22_growth`](programs/part4_exact/ch22_growth.py) [`ch22_hand`](programs/part4_exact/ch22_hand.py) |
 

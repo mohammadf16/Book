@@ -37,7 +37,8 @@ def tsp(n, d, show=True):
             print("round", rounds, "value", pulp.value(m.objective), parts)
         if len(parts) == 1:
             return pulp.value(m.objective), used, rounds
-        for S in parts:
+        # S and its complement give the same cut: with two parts add one
+        for S in parts if len(parts) > 2 else parts[:1]:
             m += pulp.lpSum(x[i, j] for i, j in E
                             if (i in S) != (j in S)) >= 2
 # [holes]

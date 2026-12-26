@@ -1,6 +1,7 @@
 # [main]
 def branch_and_bound(value, weight, capacity):
     """items must be sorted by value/weight, best first"""
+    assert all(v == int(v) for v in value)     # int(z) below needs it
     n, best, nodes = len(value), [0, ()], []
 
     def bound(k, room, val):           # greedy LP bound on items k, ...
