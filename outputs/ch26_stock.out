@@ -1,0 +1,16 @@
+everybody, every day: cost 1179
+always full: cost 639
+   day 1 {4: 6}
+   day 2 {1: 6, 3: 8}
+   day 3 {2: 8, 4: 4}
+   day 4 {1: 6, 3: 8}
+   day 5 -
+   day 6 -
+any quantity: cost 517
+   day 1 -
+   day 2 {2: 2, 4: 4}
+   day 3 {1: 6, 3: 8}
+   day 4 {2: 6, 4: 6}
+   day 5 {1: 6, 3: 8}
+   day 6 -
+with production: cost 783  output per day [0, 0, 22, 0, 14, 0]

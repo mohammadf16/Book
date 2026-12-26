@@ -1,0 +1,11 @@
+12 km, leave   naive    correct
+      09:00.0 09:36.0 09:33.0
+      09:20.0 09:56.0 09:43.0
+      09:29.0 10:05.0 09:47.5
+      09:31.0 09:49.0 09:49.0
+      09:40.0 09:58.0 09:58.0
+leave 08:00.0 arrive 08:24.0 via ring
+leave 09:00.0 arrive 09:24.0 via ring
+leave 09:18.0 arrive 09:42.0 via centre
+leave 09:19.0 arrive 09:42.5 via centre
+leave 10:00.0 arrive 10:18.0 via centre

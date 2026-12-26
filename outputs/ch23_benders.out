@@ -1,0 +1,8 @@
+open A   rent+service  41  upper  41  cut: eta >= 32 - [0, 5, 12]
+    master: lower bound 29
+open C   rent+service  35  upper  35  cut: eta >= 26 - [6, 6, 0]
+    master: lower bound 32
+open B   rent+service  39  upper  35  cut: eta >= 34 - [7, 0, 14]
+    master: lower bound 34
+open BC  rent+service  34  upper  34  cut: eta >= 20 - [3, 0, 0]
+    master: lower bound 34

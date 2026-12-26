@@ -1,0 +1,15 @@
+floor 40 used 37
+ABC  side doors: True   rear door only: False
+ACB  side doors: True   rear door only: False
+BAC  side doors: True   rear door only: False
+BCA  side doors: True   rear door only: False
+CAB  side doors: True   rear door only: True
+CBA  side doors: True   rear door only: True
+   box B at x, y = (0, 0) size (2, 4)
+   box A at x, y = (2, 0) size (3, 5)
+   box C at x, y = (0, 4) size (2, 2)
+   box C at x, y = (0, 6) size (5, 2)
+limits of the axles: (3400, 8000)
+four pallets  (3300, 5200)
+rear two gone (3550, 2950)
+front two gone (2350, 4150)

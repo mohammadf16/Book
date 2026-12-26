@@ -1,0 +1,12 @@
+vans needed, share of days:
+   1: 0.7 % 2: 12.8 % 3: 41.5 % 4: 35.1 % 5: 8.6 % 6: 1.0 % 7: 0.1 %
+average 3.42
+book 2: mean 670  worst 5 % 1149
+book 3: mean 596  worst 5 % 1039
+book 4: mean 629  worst 5 % 929
+book 5: mean 753  worst 5 % 819
+book 6: mean 900  worst 5 % 908
+cheapest: 3  careful: 4
+5 scenarios choose {2: 3, 3: 108, 4: 88, 5: 1}
+20 scenarios choose {3: 170, 4: 30}
+100 scenarios choose {3: 199, 4: 1}

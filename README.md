@@ -67,8 +67,9 @@ Book/
 │   ├── part2_problems/        chapters  6-11
 │   ├── part3_heuristics/      chapters 12-15
 │   ├── part4_exact/           chapters 16-22
-│   ├── part5_field/           chapters 23-24
-│   └── problems/              chapter  25
+│   ├── part5_advanced/        chapters 23-28
+│   ├── part6_field/           chapters 29-30
+│   └── problems/              chapter  31
 ├── outputs/                   the outputs printed in the book
 ├── data/                      input files and their licences
 ├── proofs/                    optimality certificates of the ten race instances
@@ -77,7 +78,7 @@ Book/
 
 <div dir="rtl" align="right">
 
-شرح یک‌خطی هر ۱۰۳ برنامه در [فهرست کامل برنامه‌ها](programs/README.md) است.
+شرح یک‌خطی هر ۱۳۳ برنامه در [فهرست کامل برنامه‌ها](programs/README.md) است.
 
 <a name="chapters"></a>
 ## نقشه‌ی فصل‌ها
@@ -110,7 +111,7 @@ Book/
 |---|---|---|
 | ۱۲ | روش‌های سازنده | [`ch12_gap`](programs/part3_heuristics/ch12_gap.py) [`ch12_race`](programs/part3_heuristics/ch12_race.py) [`ch12_regret`](programs/part3_heuristics/ch12_regret.py) [`ch12_savings`](programs/part3_heuristics/ch12_savings.py) [`ch12_sweep`](programs/part3_heuristics/ch12_sweep.py) |
 | ۱۳ | جست‌وجوی محلی در مسیریابی | [`ch13_local`](programs/part3_heuristics/ch13_local.py) [`ch13_race`](programs/part3_heuristics/ch13_race.py) [`ch13_segments`](programs/part3_heuristics/ch13_segments.py) |
-| ۱۴ | فراابتکاری‌ها و آزمایش درست | [`ch14_anneal`](programs/part3_heuristics/ch14_anneal.py) [`ch14_genetic`](programs/part3_heuristics/ch14_genetic.py) [`ch14_ils`](programs/part3_heuristics/ch14_ils.py) [`ch14_race`](programs/part3_heuristics/ch14_race.py) [`ch14_tabu`](programs/part3_heuristics/ch14_tabu.py) |
+| ۱۴ | فراابتکاری‌ها و آزمایش درست | [`ch14_anneal`](programs/part3_heuristics/ch14_anneal.py) [`ch14_genetic`](programs/part3_heuristics/ch14_genetic.py) [`ch14_ils`](programs/part3_heuristics/ch14_ils.py) [`ch14_more`](programs/part3_heuristics/ch14_more.py) [`ch14_race`](programs/part3_heuristics/ch14_race.py) [`ch14_tabu`](programs/part3_heuristics/ch14_tabu.py) |
 | ۱۵ | همسایگی بزرگ تطبیقی | [`ch15_alns`](programs/part3_heuristics/ch15_alns.py) [`ch15_pool`](programs/part3_heuristics/ch15_pool.py) [`ch15_race`](programs/part3_heuristics/ch15_race.py) |
 
 ### بخش چهارم: روش‌های دقیق
@@ -125,18 +126,29 @@ Book/
 | ۲۱ | شاخه و قیمت | [`ch21_hand`](programs/part4_exact/ch21_hand.py) [`ch21_tree`](programs/part4_exact/ch21_tree.py) |
 | ۲۲ | شمارش مسیرها و گواهی بهینگی | [`ch22_check`](programs/part4_exact/ch22_check.py) [`ch22_enum`](programs/part4_exact/ch22_enum.py) [`ch22_growth`](programs/part4_exact/ch22_growth.py) [`ch22_hand`](programs/part4_exact/ch22_hand.py) |
 
-### بخش پنجم: از کلاس تا میدان
+### بخش پنجم: مسئله‌های پیشرفته
 
 | فصل | موضوع | برنامه‌ها |
 |---|---|---|
-| ۲۳ | مرزهای تازه | [`ch23_charge`](programs/part5_field/ch23_charge.py) [`ch23_drone`](programs/part5_field/ch23_drone.py) [`ch23_dynamic`](programs/part5_field/ch23_dynamic.py) [`ch23_echelon`](programs/part5_field/ch23_echelon.py) [`ch23_electric`](programs/part5_field/ch23_electric.py) [`ch23_learning`](programs/part5_field/ch23_learning.py) [`ch23_stochastic`](programs/part5_field/ch23_stochastic.py) |
-| ۲۴ | از کارگاه تا صنعت و پژوهش | [`ch24_bench`](programs/part5_field/ch24_bench.py) [`ch24_extract`](programs/part5_field/ch24_extract.py) [`ch24_map`](programs/part5_field/ch24_map.py) [`ch24_ortools`](programs/part5_field/ch24_ortools.py) [`ch24_pyvrp`](programs/part5_field/ch24_pyvrp.py) [`ch24_solomon`](programs/part5_field/ch24_solomon.py) |
+| ۲۳ | راه‌های دیگر اثبات: برش، بندرز و محدودیت | [`ch23_benders`](programs/part5_advanced/ch23_benders.py) [`ch23_branchcut`](programs/part5_advanced/ch23_branchcut.py) [`ch23_comb`](programs/part5_advanced/ch23_comb.py) [`ch23_cp`](programs/part5_advanced/ch23_cp.py) [`ch23_faces`](programs/part5_advanced/ch23_faces.py) [`ch23_models`](programs/part5_advanced/ch23_models.py) |
+| ۲۴ | ساعت، ترافیک، سوخت و راننده | [`ch24_fuel`](programs/part5_advanced/ch24_fuel.py) [`ch24_goals`](programs/part5_advanced/ch24_goals.py) [`ch24_hours`](programs/part5_advanced/ch24_hours.py) [`ch24_tdvrp`](programs/part5_advanced/ch24_tdvrp.py) [`ch24_traffic`](programs/part5_advanced/ch24_traffic.py) |
+| ۲۵ | کدام مشتری، کدام خیابان؟ | [`ch25_carrier`](programs/part5_advanced/ch25_carrier.py) [`ch25_choose`](programs/part5_advanced/ch25_choose.py) [`ch25_doors`](programs/part5_advanced/ch25_doors.py) [`ch25_lockers`](programs/part5_advanced/ch25_lockers.py) [`ch25_streets`](programs/part5_advanced/ch25_streets.py) |
+| ۲۶ | مسیر همراه با تصمیم‌های دیگر | [`ch26_load`](programs/part5_advanced/ch26_load.py) [`ch26_location`](programs/part5_advanced/ch26_location.py) [`ch26_ride`](programs/part5_advanced/ch26_ride.py) [`ch26_same`](programs/part5_advanced/ch26_same.py) [`ch26_stock`](programs/part5_advanced/ch26_stock.py) |
+| ۲۷ | برنامه برای فردایی که نمی‌دانیم | [`ch27_apriori`](programs/part5_advanced/ch27_apriori.py) [`ch27_book`](programs/part5_advanced/ch27_book.py) [`ch27_ontime`](programs/part5_advanced/ch27_ontime.py) [`ch27_robust`](programs/part5_advanced/ch27_robust.py) |
+| ۲۸ | تخمین بدون حل، منطقه‌بندی و تاریخ | [`ch28_districts`](programs/part5_advanced/ch28_districts.py) [`ch28_learn`](programs/part5_advanced/ch28_learn.py) [`ch28_square`](programs/part5_advanced/ch28_square.py) |
+
+### بخش ششم: از کلاس تا میدان
+
+| فصل | موضوع | برنامه‌ها |
+|---|---|---|
+| ۲۹ | مرزهای تازه | [`ch29_charge`](programs/part6_field/ch29_charge.py) [`ch29_drone`](programs/part6_field/ch29_drone.py) [`ch29_dynamic`](programs/part6_field/ch29_dynamic.py) [`ch29_echelon`](programs/part6_field/ch29_echelon.py) [`ch29_electric`](programs/part6_field/ch29_electric.py) [`ch29_learning`](programs/part6_field/ch29_learning.py) [`ch29_stochastic`](programs/part6_field/ch29_stochastic.py) |
+| ۳۰ | از کارگاه تا صنعت و پژوهش | [`ch30_bench`](programs/part6_field/ch30_bench.py) [`ch30_extract`](programs/part6_field/ch30_extract.py) [`ch30_map`](programs/part6_field/ch30_map.py) [`ch30_ortools`](programs/part6_field/ch30_ortools.py) [`ch30_pyvrp`](programs/part6_field/ch30_pyvrp.py) [`ch30_solomon`](programs/part6_field/ch30_solomon.py) |
 
 ### بخش پایانی: مسئله‌ها
 
 | فصل | موضوع | برنامه‌ها |
 |---|---|---|
-| ۲۵ | شصت مسئله‌ی جامع | [`ch25_projects`](programs/problems/ch25_projects.py) |
+| ۳۱ | شصت مسئله‌ی جامع | [`ch31_projects`](programs/problems/ch31_projects.py) |
 
 <a name="paths"></a>
 ## از کجا شروع کنم؟
@@ -146,7 +158,7 @@ Book/
 | تازه‌کارید | `ch01_evaluate` ← `ch02_growth` ← `ch03_routes` ← `ch07_subtour` ← `ch09_twoindex` |
 | برنامه‌ی خوب و سریع می‌خواهید | `ch12_savings` ← `ch13_local` ← `ch15_alns` ← `ch15_race` |
 | روش دقیق را می‌خواهید | `ch16_qroute` ← `ch17_race` ← `ch18_label` ← `ch20_cuts` ← `ch22_enum` ← `ch22_check` |
-| با ابزار آماده کار می‌کنید | `ch24_bench` ← `ch24_ortools` ← `ch24_pyvrp` ← `ch24_map` |
+| با ابزار آماده کار می‌کنید | `ch30_bench` ← `ch30_ortools` ← `ch30_pyvrp` ← `ch30_map` |
 
 دو داده در سراسر کتاب تکرار می‌شوند تا روش‌ها مقایسه‌پذیر باشند:
 
@@ -178,7 +190,7 @@ python run.py ch22_check        # all ten: several minutes
 
 | نمونه | ۱ | ۲ | ۳ | ۴ | ۵ | ۶ | ۷ | ۸ | ۹ | ۱۰ |
 |---|---|---|---|---|---|---|---|---|---|---|
-| طول بهینه | ۱۳۰۳٫۶۳ | ۱۰۵۴٫۵۵ | ۱۱۳۰٫۰۵ | ۱۰۰۵٫۲۶ | ۱۱۴۱٫۶۵ | ۱۲۱۷٫۳۴ | ۱۱۱۸٫۰۶ | ۱۰۳۱٫۶۸ | ۱۲۰۶٫۷۸ | ۱۱۲۸٫۹۰ |
+| طول بهینه | ۱۳۰۳.۶۳ | ۱۰۵۴.۵۵ | ۱۱۳۰.۰۵ | ۱۰۰۵.۲۶ | ۱۱۴۱.۶۵ | ۱۲۱۷.۳۴ | ۱۱۱۸.۰۶ | ۱۰۳۱.۶۸ | ۱۲۰۶.۷۸ | ۱۱۲۸.۹۰ |
 
 یک تمرین خوب: یک عدد از یکی از گواهی‌ها را عوض کنید و ببینید وارس چه می‌گوید. برنامه‌ی `ch22_enum` گواهی‌ها را از نو می‌سازد و روی همین فایل‌ها می‌نویسد؛ پیش از اجرایش یک نسخه نگه دارید.
 
@@ -222,7 +234,7 @@ pytest                   # with the certificates of all ten instances
 </div>
 
 ```bash
-python run.py ch24_extract my_area.osm data/my_area.json
+python run.py ch30_extract my_area.osm data/my_area.json
 ```
 
 <div dir="rtl" align="right">
@@ -259,6 +271,6 @@ python run.py --flat my_folder
 Companion code of a Persian textbook on **vehicle routing: modelling, algorithms and implementation**. It holds the complete version of every program printed in the book, the printed outputs, the data, and machine-checkable optimality certificates for ten 60-customer instances.
 
 - **Run:** `pip install -r requirements.txt`, then `python run.py` for the list and `python run.py ch12_savings` for one program.
-- **Topics:** shortest paths, TSP, CVRP, VRPTW, savings and local search, ALNS, Lagrangian relaxation, column generation, ng-route labelling, bucket graphs, rounded capacity, subset-row and rank-1 cuts, branch-and-price, route enumeration, electric vehicles, two-echelon routing, drones, stochastic and dynamic routing, a small learned policy, CVRPLIB, OR-Tools, PyVRP and OpenStreetMap.
+- **Topics:** shortest paths, TSP, CVRP, VRPTW, savings and local search, ALNS, Lagrangian relaxation, column generation, ng-route labelling, bucket graphs, rounded capacity, subset-row and rank-1 cuts, branch-and-price, route enumeration, electric vehicles, two-echelon routing, drones, stochastic, robust and dynamic routing, Benders decomposition and branch-and-cut, time-dependent travel, driver rules, fuel, orienteering, arc routing, location-, inventory- and loading-routing, a small learned policy, CVRPLIB, OR-Tools, PyVRP and OpenStreetMap.
 - **Check:** `pytest -m "not slow"` compares known answers, independent methods and the printed outputs; `python run.py ch22_check 5` verifies a proof of optimality from scratch.
 - **Licences:** data licences are in [data/LICENSES.md](data/LICENSES.md); a licence for the code has not been chosen yet, so all rights are reserved for now.

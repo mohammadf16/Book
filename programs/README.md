@@ -8,6 +8,7 @@
 
 | برنامه | کار | خروجی |
 |---|---|---|
+| [`plans`](common/plans.py) | بهترین برنامه با شمارش همه‌ی گروه‌ها | [خروجی](../outputs/plans.out) |
 | [`race`](common/race.py) | ده نمونه‌ی میدان مسابقه و وارس جواب | – |
 | [`sepidar`](common/sepidar.py) | داده و تابع‌های پایه‌ی مثال سپیدار | – |
 
@@ -170,6 +171,7 @@
 | [`ch14_anneal`](part3_heuristics/ch14_anneal.py) | سردسازی شبیه‌سازی‌شده | – |
 | [`ch14_genetic`](part3_heuristics/ch14_genetic.py) | ژنتیک ترکیبی | – |
 | [`ch14_ils`](part3_heuristics/ch14_ils.py) | جست‌وجوی محلی تکرارشونده: تکان، برش و تکرار | – |
+| [`ch14_more`](part3_heuristics/ch14_more.py) | همسایگی متغیر؛ ساختن نیمه‌تصادفی و تکرار؛ قدم زدن میان دو تور بزرگ؛ جریمه‌ی یال‌های بلند؛ مورچه‌ها با برش بهینه | [خروجی](../outputs/ch14_more.out) |
 | [`ch14_race`](part3_heuristics/ch14_race.py) | مسابقه‌ی چهار روش | [خروجی](../outputs/ch14_race.out) |
 | [`ch14_tabu`](part3_heuristics/ch14_tabu.py) | جست‌وجوی ممنوع | [خروجی](../outputs/ch14_tabu.out) |
 
@@ -244,38 +246,98 @@
 | [`ch22_growth`](part4_exact/ch22_growth.py) | رشد استخر مسیرها با فاصله | [خروجی](../outputs/ch22_growth.out) |
 | [`ch22_hand`](part4_exact/ch22_hand.py) | شمارش دستی سپیدار با برنامه | [خروجی](../outputs/ch22_hand.out) |
 
-## بخش پنجم: از کلاس تا میدان
+## بخش پنجم: مسئله‌های پیشرفته
 
-### فصل ۲۳: مرزهای تازه
-
-| برنامه | کار | خروجی |
-|---|---|---|
-| [`ch23_charge`](part5_field/ch23_charge.py) | چقدر و کجا شارژ کنیم؟ منحنی شارژ شکسته | [خروجی](../outputs/ch23_charge.out) |
-| [`ch23_drone`](part5_field/ch23_drone.py) | یک ون و یک پهپاد | [خروجی](../outputs/ch23_drone.out) |
-| [`ch23_dynamic`](part5_field/ch23_dynamic.py) | سفارش‌های لحظه‌ای: برو یا صبر کن؟ | [خروجی](../outputs/ch23_dynamic.out) |
-| [`ch23_echelon`](part5_field/ch23_echelon.py) | پخش دوسطحی: کامیون تا انبارک، ون تا مشتری | [خروجی](../outputs/ch23_echelon.out) |
-| [`ch23_electric`](part5_field/ch23_electric.py) | سپیدار با ون برقی و باتری کوچک | [خروجی](../outputs/ch23_electric.out) |
-| [`ch23_learning`](part5_field/ch23_learning.py) | سیاست کوچکی که از تورهای خودش یاد می‌گیرد | [خروجی](../outputs/ch23_learning.out) |
-| [`ch23_stochastic`](part5_field/ch23_stochastic.py) | تقاضای تصادفی و پر کردن پیشگیرانه | [خروجی](../outputs/ch23_stochastic.out) |
-
-### فصل ۲۴: از کارگاه تا صنعت و پژوهش
+### فصل ۲۳: راه‌های دیگر اثبات: برش، بندرز و محدودیت
 
 | برنامه | کار | خروجی |
 |---|---|---|
-| [`ch24_bench`](part5_field/ch24_bench.py) | خواندن CVRPLIB، وارسی جواب و سنجش روش‌های کتاب | [خروجی](../outputs/ch24_bench.out) |
-| [`ch24_extract`](part5_field/ch24_extract.py) | ساختن گراف خیابان از نقشه‌ی OpenStreetMap | – |
-| [`ch24_map`](part5_field/ch24_map.py) | ماتریس فاصله‌ی خیابانی در شیراز | [خروجی](../outputs/ch24_map.out) |
-| [`ch24_ortools`](part5_field/ch24_ortools.py) | همان نمونه با OR-Tools | [خروجی](../outputs/ch24_ortools.out) |
-| [`ch24_pyvrp`](part5_field/ch24_pyvrp.py) | نمونه‌ی استاندارد و سپیدار با PyVRP | [خروجی](../outputs/ch24_pyvrp.out) |
-| [`ch24_solomon`](part5_field/ch24_solomon.py) | قالب سولومون و دو قاعده‌ی دقت | [خروجی](../outputs/ch24_solomon.out) |
+| [`ch23_benders`](part5_advanced/ch23_benders.py) | گفت‌وگوی مدیر و کارشناس | [خروجی](../outputs/ch23_benders.out) |
+| [`ch23_branchcut`](part5_advanced/ch23_branchcut.py) | برنامه‌ی خطی با برش‌های افزوده؛ پیدا کردن گروه‌های نقض‌شده؛ درخت شاخه و برش | [خروجی](../outputs/ch23_branchcut.out) |
+| [`ch23_comb`](part5_advanced/ch23_comb.py) | دو مثلث، پیش و پس از شانه | [خروجی](../outputs/ch23_comb.out) |
+| [`ch23_cp`](part5_advanced/ch23_cp.py) | تنگ کردن دامنه‌ی زمان؛ سپیدار با محدودیت دور | [خروجی](../outputs/ch23_cp.out) |
+| [`ch23_faces`](part5_advanced/ch23_faces.py) | بُعد چندوجهی و وجه‌ها | [خروجی](../outputs/ch23_faces.out) |
+| [`ch23_models`](part5_advanced/ch23_models.py) | قیدهای چهار مدل | [خروجی](../outputs/ch23_models.out) |
+
+### فصل ۲۴: ساعت، ترافیک، سوخت و راننده
+
+| برنامه | کار | خروجی |
+|---|---|---|
+| [`ch24_fuel`](part5_advanced/ch24_fuel.py) | مدل سوخت و بهترین سرعت؛ سوخت یک مسیر با بار کم‌شونده | [خروجی](../outputs/ch24_fuel.out) |
+| [`ch24_goals`](part5_advanced/ch24_goals.py) | جمع انتظار مشتری‌ها؛ همه‌ی برنامه‌ها و نقطه‌های غلبه‌نشده | [خروجی](../outputs/ch24_goals.out) |
+| [`ch24_hours`](part5_advanced/ch24_hours.py) | زمان واقعی با توقف اجباری؛ بهترین زمان توقف با دایکسترا روی وضعیت‌ها | [خروجی](../outputs/ch24_hours.out) |
+| [`ch24_tdvrp`](part5_advanced/ch24_tdvrp.py) | سپیدار با سرعت‌های صبح و عصر | [خروجی](../outputs/ch24_tdvrp.out) |
+| [`ch24_traffic`](part5_advanced/ch24_traffic.py) | رسیدن با سرعت دوره‌ای؛ دایکسترا با ساعت | [خروجی](../outputs/ch24_traffic.out) |
+
+### فصل ۲۵: کدام مشتری، کدام خیابان؟
+
+| برنامه | کار | خروجی |
+|---|---|---|
+| [`ch25_carrier`](part5_advanced/ch25_carrier.py) | تقسیم میان ون خودی و باربری | [خروجی](../outputs/ch25_carrier.out) |
+| [`ch25_choose`](part5_advanced/ch25_choose.py) | کوتاه‌ترین تور هر زیرمجموعه؛ جهت‌یابی، تیم، سود و سهمیه | [خروجی](../outputs/ch25_choose.out) |
+| [`ch25_doors`](part5_advanced/ch25_doors.py) | برنامه‌ریزی پویا روی مشتری و در | – |
+| [`ch25_lockers`](part5_advanced/ch25_lockers.py) | تور پوششی؛ صندوق‌های امانات؛ گروه به گروه | [خروجی](../outputs/ch25_lockers.out) |
+| [`ch25_streets`](part5_advanced/ch25_streets.py) | خیابان‌ها و بارها؛ پیمایش راه با سه قاعده | [خروجی](../outputs/ch25_streets.out) |
+
+### فصل ۲۶: مسیر همراه با تصمیم‌های دیگر
+
+| برنامه | کار | خروجی |
+|---|---|---|
+| [`ch26_load`](part5_advanced/ch26_load.py) | چیدن جعبه‌ها با ترتیب پیاده شدن؛ سهم هر محور با قاعده‌ی اهرم | [خروجی](../outputs/ch26_load.out) |
+| [`ch26_location`](part5_advanced/ch26_location.py) | جایابی و مسیریابی با هم | [خروجی](../outputs/ch26_location.out) |
+| [`ch26_ride`](part5_advanced/ch26_ride.py) | دیرتر حرکت کردن بدون دیر رسیدن | [خروجی](../outputs/ch26_ride.out) |
+| [`ch26_same`](part5_advanced/ch26_same.py) | برنامه‌ی جداگانه و الگو | [خروجی](../outputs/ch26_same.out) |
+| [`ch26_stock`](part5_advanced/ch26_stock.py) | چهار فروشگاه و شش روز؛ مدل مسیریابی با موجودی و تولید | [خروجی](../outputs/ch26_stock.out) |
+
+### فصل ۲۷: برنامه برای فردایی که نمی‌دانیم
+
+| برنامه | کار | خروجی |
+|---|---|---|
+| [`ch27_apriori`](part5_advanced/ch27_apriori.py) | طول میانگین به دو روش | [خروجی](../outputs/ch27_apriori.out) |
+| [`ch27_book`](part5_advanced/ch27_book.py) | اجاره‌ی ون با نمونه | [خروجی](../outputs/ch27_book.out) |
+| [`ch27_ontime`](part5_advanced/ch27_ontime.py) | توزیع زمان رسیدن در طول مسیر | [خروجی](../outputs/ch27_ontime.out) |
+| [`ch27_robust`](part5_advanced/ch27_robust.py) | بدترین بار و احتمال کمبود | [خروجی](../outputs/ch27_robust.out) |
+
+### فصل ۲۸: تخمین بدون حل، منطقه‌بندی و تاریخ
+
+| برنامه | کار | خروجی |
+|---|---|---|
+| [`ch28_districts`](part5_advanced/ch28_districts.py) | قطاع‌ها و هزینه‌ی هر روز | [خروجی](../outputs/ch28_districts.out) |
+| [`ch28_learn`](part5_advanced/ch28_learn.py) | کمترین مربعات با خطای نسبی | [خروجی](../outputs/ch28_learn.out) |
+| [`ch28_square`](part5_advanced/ch28_square.py) | قانون ریشه و فرمول داگانزو | [خروجی](../outputs/ch28_square.out) |
+
+## بخش ششم: از کلاس تا میدان
+
+### فصل ۲۹: مرزهای تازه
+
+| برنامه | کار | خروجی |
+|---|---|---|
+| [`ch29_charge`](part6_field/ch29_charge.py) | چقدر و کجا شارژ کنیم؟ منحنی شارژ شکسته | [خروجی](../outputs/ch29_charge.out) |
+| [`ch29_drone`](part6_field/ch29_drone.py) | یک ون و یک پهپاد | [خروجی](../outputs/ch29_drone.out) |
+| [`ch29_dynamic`](part6_field/ch29_dynamic.py) | سفارش‌های لحظه‌ای: برو یا صبر کن؟ | [خروجی](../outputs/ch29_dynamic.out) |
+| [`ch29_echelon`](part6_field/ch29_echelon.py) | پخش دوسطحی: کامیون تا انبارک، ون تا مشتری | [خروجی](../outputs/ch29_echelon.out) |
+| [`ch29_electric`](part6_field/ch29_electric.py) | سپیدار با ون برقی و باتری کوچک | [خروجی](../outputs/ch29_electric.out) |
+| [`ch29_learning`](part6_field/ch29_learning.py) | سیاست کوچکی که از تورهای خودش یاد می‌گیرد | [خروجی](../outputs/ch29_learning.out) |
+| [`ch29_stochastic`](part6_field/ch29_stochastic.py) | تقاضای تصادفی و پر کردن پیشگیرانه | [خروجی](../outputs/ch29_stochastic.out) |
+
+### فصل ۳۰: از کارگاه تا صنعت و پژوهش
+
+| برنامه | کار | خروجی |
+|---|---|---|
+| [`ch30_bench`](part6_field/ch30_bench.py) | خواندن CVRPLIB، وارسی جواب و سنجش روش‌های کتاب | [خروجی](../outputs/ch30_bench.out) |
+| [`ch30_extract`](part6_field/ch30_extract.py) | ساختن گراف خیابان از نقشه‌ی OpenStreetMap | – |
+| [`ch30_map`](part6_field/ch30_map.py) | ماتریس فاصله‌ی خیابانی در شیراز | [خروجی](../outputs/ch30_map.out) |
+| [`ch30_ortools`](part6_field/ch30_ortools.py) | همان نمونه با OR-Tools | [خروجی](../outputs/ch30_ortools.out) |
+| [`ch30_pyvrp`](part6_field/ch30_pyvrp.py) | نمونه‌ی استاندارد و سپیدار با PyVRP | [خروجی](../outputs/ch30_pyvrp.out) |
+| [`ch30_solomon`](part6_field/ch30_solomon.py) | قالب سولومون و دو قاعده‌ی دقت | [خروجی](../outputs/ch30_solomon.out) |
 
 ## بخش پایانی: مسئله‌ها
 
-### فصل ۲۵: شصت مسئله‌ی جامع
+### فصل ۳۱: شصت مسئله‌ی جامع
 
 | برنامه | کار | خروجی |
 |---|---|---|
-| [`ch25_projects`](problems/ch25_projects.py) | داده‌ی پروژه‌های گروهی | [خروجی](../outputs/ch25_projects.out) |
+| [`ch31_projects`](problems/ch31_projects.py) | داده‌ی پروژه‌های گروهی | [خروجی](../outputs/ch31_projects.out) |
 
 </div>
 

@@ -1,0 +1,11 @@
+(1, 2, 3) tour 32 waiting 36
+(1, 3, 2) tour 26 waiting 34
+(2, 1, 3) tour 26 waiting 32
+(2, 3, 1) tour 26 waiting 44
+(3, 1, 2) tour 26 waiting 46
+(3, 2, 1) tour 32 waiting 60
+shortest 100 km, waiting 123 [(1, 3, 6), (2, 4), (7, 5, 8)]
+kindest  104 km, waiting 111 [(1, 3, 6), (2, 4), (7, 8, 5)]
+front (km, waiting): [(100, 123), (104, 111)]
+front (km, longest - shortest): [(100, 22), (114, 16), (124, 6)]
+same, best orders only: [(100, 22), (114, 16), (124, 6)]

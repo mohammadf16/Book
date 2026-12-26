@@ -1,7 +1,7 @@
 """The same instance with the routing library of OR-Tools."""
 import sys
 from ortools.constraint_solver import pywrapcp, routing_enums_pb2 as kind
-from ch24_bench import read_vrp, read_sol, matrix, cost, valid, gap
+from ch30_bench import read_vrp, read_sol, matrix, cost, valid, gap
 
 # [main]
 def solve(D, q, Q, vans, seconds):

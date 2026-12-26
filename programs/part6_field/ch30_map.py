@@ -2,7 +2,7 @@
 Map data (c) OpenStreetMap contributors, licence ODbL."""
 import heapq
 import json
-from ch24_extract import metres
+from ch30_extract import metres
 
 STOPS = [("Valiasr Park (start)", 29.60697, 52.55563, 0),
          ("Pars Museum", 29.61595, 52.54502, 3),

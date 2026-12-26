@@ -1,0 +1,16 @@
+n=4: 6 edges, 3 tours, dimension 2
+   x01 >= 0       : 0 of 1
+   subtour {0,1}  : 1 of 1
+n=5: 10 edges, 12 tours, dimension 5
+   x01 >= 0       : 4 of 4
+   subtour {0,1}  : 4 of 4
+n=6: 15 edges, 60 tours, dimension 9
+   x01 >= 0       : 8 of 8
+   subtour {0,1}  : 8 of 8
+   subtour {0,1,2}: 8 of 8
+   comb           : 8 of 8
+n=7: 21 edges, 360 tours, dimension 14
+   x01 >= 0       : 13 of 13
+   subtour {0,1}  : 13 of 13
+   subtour {0,1,2}: 13 of 13
+   comb           : 13 of 13

@@ -1,0 +1,21 @@
+Sepidar
+  root round  1  value    86.00  new cuts 1
+  root round  2  value    88.00  new cuts 5
+  root round  3  value    96.00  new cuts 1
+  root round  4  value   100.00  new cuts 0
+node   1  value   100.00  cuts   7  integer
+  100.0 [[8, 5, 7], [4, 2], [3, 6, 1]]
+n=15 vans 3: lower  608.0 upper  608.0  nodes    1  cuts   49
+n=15 vans 3: lower  538.0 upper  538.0  nodes    1  cuts   60
+n=20 vans 4: lower  740.0 upper  740.0  nodes   79  cuts  284
+node   1  value   907.00  cuts 170  edge (1, 6) = 0.50
+node   2  value   908.50  cuts   8  edge (5, 22) = 0.50
+node   3  value   907.00  cuts   0  edge (7, 23) = 0.50
+node   4  value   912.50  cuts   0  edge (5, 14) = 0.50
+node   5  value   922.67  cuts  21  edge (0, 10) = 0.50
+node   6  value   914.00  cuts   0  integer
+node   7  value   913.50  cuts   4  closed
+node   8  value   914.33  cuts   0  closed
+node   9  value   914.00  cuts   0  closed
+n=25 vans 5: lower  914.0 upper  914.0  nodes    9  cuts  203
+n=25 vans 6: lower  906.0 upper  906.0  nodes   33  cuts  193

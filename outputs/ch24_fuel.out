@@ -1,0 +1,18 @@
+litres per 100 km, empty truck
+   20 km/h   24.09
+   30 km/h   18.53
+   40 km/h   16.24
+   55 km/h   15.29
+   70 km/h   15.91
+   90 km/h   18.23
+one extra tonne: 0.84
+wage 0 best speed 55.2
+wage 5 best speed 73.5
+wage 10 best speed 85.6
+(1, 3, 6) 42 km 8.454 l
+(6, 3, 1) 42 km 8.521 l
+(2, 4) 20 km 3.991 l
+(4, 2) 20 km 4.092 l
+(7, 5, 8) 38 km 7.612 l
+(8, 5, 7) 38 km 7.491 l
+least fuel: 19.86 [(1, 6, 3), (2, 4), (8, 5, 7)] 100 km

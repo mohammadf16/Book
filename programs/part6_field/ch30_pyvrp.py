@@ -1,7 +1,7 @@
 """PyVRP: a benchmark file in three lines, then our own model."""
 from pyvrp import Model, read, solve
 from pyvrp.stop import MaxRuntime
-from ch24_bench import read_vrp, read_sol, matrix, cost, valid, gap
+from ch30_bench import read_vrp, read_sol, matrix, cost, valid, gap
 from sepidar import (XY, DEMAND, CAPACITY, READY, DUE, SERVICE, SPEED, dist)
 
 # [file]

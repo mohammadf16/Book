@@ -1,0 +1,6 @@
+coefficients: 0.909 0.594 0.021
+formula    4.8 % on new cases
+regression 3.5 % on new cases
+learned from  5 cases: 4.7 %
+learned from 10 cases: 4.0 %
+learned from 20 cases: 3.5 %

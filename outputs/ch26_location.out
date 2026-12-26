@@ -1,0 +1,8 @@
+west              estimate  828   true cost 950
+   best: west(1, 3, 6) west(2, 4) west(7, 5, 8)
+north             estimate  986   true cost 1028
+south             estimate  742   true cost 952
+west+north        estimate  734   true cost 1000
+west+south        estimate  746   true cost 1004
+north+south       estimate  680   true cost 1010
+west+north+south  estimate  684   true cost 1062

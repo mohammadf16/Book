@@ -1,0 +1,13 @@
+ 4.5 h of driving takes 4 h 30 min
+   5 h of driving takes 5 h 45 min
+   9 h of driving takes 9 h 45 min
+ 9.5 h of driving takes 21 h 15 min
+  13 h of driving takes 24 h 45 min
+  20 h of driving takes 43 h 30 min
+breaks when forced
+   14:00 customer 2 has closed
+breaks chosen freely
+   09:15 break
+   10:15 customer 1
+   13:45 customer 2
+forced breaks would arrive at 14:15

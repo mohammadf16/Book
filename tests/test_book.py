@@ -10,13 +10,13 @@ BEST = {1: 1303.63, 3: 1130.05}                 # proved optimal, chapter 22
 
 # [sample]
 def test_known_answer():
-    from ch24_pyvrp import sepidar
+    from ch30_pyvrp import sepidar
     assert sepidar(windows=False).cost() == 100
     assert sepidar(windows=True).cost() == 106
 
 def test_two_ways_agree():
     """dynamic programming and plain counting give the same tour"""
-    from ch23_drone import van
+    from ch29_drone import van
     everyone = sum(1 << i for i in range(1, 9))
     assert van(0, everyone, 0) == min(
         route_length(p) for p in permutations(range(1, 9)))
@@ -71,12 +71,12 @@ def test_two_exact_models_agree():
     assert choose([("truck", 150, 4, columns(10))]) is not None
 
 def test_battery_only_adds_kilometres():
-    from ch23_electric import best_plan
+    from ch29_electric import best_plan
     km = [sum(k for k, _ in best_plan(b)[0]) for b in (22, 30, 42)]
     assert km == sorted(km, reverse=True) and km[-1] == 100
 
 def test_partial_charging():
-    from ch23_charge import plan
+    from ch29_charge import plan
     legs = [55, 50, 30, 20]
     assert plan(100, legs, [True, True, False, False])[0] == 27.5
     assert plan(100, legs, [True, False, False, False])[0] == 67.5
@@ -85,7 +85,7 @@ def test_partial_charging():
 def test_expected_cost_by_enumeration():
     """the recursion against all 3 ** 3 demand cases"""
     from itertools import product
-    from ch23_stochastic import expected, ODDS
+    from ch29_stochastic import expected, ODDS
     for route in ((1, 3, 6), (3, 6, 1), (8, 5, 7)):
         total = 0
         for case in product(*(ODDS[i] for i in route)):
@@ -121,14 +121,14 @@ def test_limited_memory_never_strengthens():
 
 # [files]
 def test_published_solution():
-    from ch24_bench import read_vrp, read_sol, matrix, cost, valid
+    from ch30_bench import read_vrp, read_sol, matrix, cost, valid
     xy, q, capacity, _ = read_vrp("data/X-n101-k25.vrp")
     plan, stated = read_sol("data/X-n101-k25.sol")
     assert valid(plan, q, capacity) and cost(matrix(xy), plan) == stated
 
 def test_reader_agrees_with_vrplib():
     vrplib = pytest.importorskip("vrplib")
-    from ch24_bench import read_vrp, matrix
+    from ch30_bench import read_vrp, matrix
     xy, q, capacity, _ = read_vrp("data/X-n101-k25.vrp")
     other = vrplib.read_instance("data/X-n101-k25.vrp")
     assert list(other["demand"]) == q and other["capacity"] == capacity
@@ -137,7 +137,7 @@ def test_reader_agrees_with_vrplib():
 
 def test_street_distances():
     """never shorter than the straight line; triangle inequality"""
-    from ch24_map import matrices
+    from ch30_map import matrices
     road, line = matrices()
     n = range(len(road))
     assert all(road[i][j] >= line[i][j] - 1 for i in n for j in n)
