@@ -15,7 +15,7 @@ TIMED = {                      # print seconds, or depend on the time limit
     "ch20_cuts", "ch21_tree", "ch22_check", "ch22_enum", "ch22_growth",
     "ch29_dynamic", "ch29_learning", "ch30_bench", "ch30_ortools",
     "ch30_pyvrp"}
-TIES = {"ch10_vrptw"}           # several plans of equal length: compare values
+TIES = {"ch10_vrptw", "ch23_cp"}  # several plans of equal length: compare values
 BOOK = {p.stem: p for p in ROOT.rglob("ch*.out")}
 NAMES = sorted(set(BOOK) - TIMED)
 
